@@ -1,6 +1,5 @@
 ```java
-
-public class NavigateMaze extends AbstractAStarNode<int[]> {
+public class Maze extends AbstractAStarNode<int[]> {
 
     @Override
     public List<AbstractAStarNode> getSuccessors() {
@@ -32,13 +31,11 @@ public class NavigateMaze extends AbstractAStarNode<int[]> {
 
 
 ```java
-  
 private int currentRow;
 private int currentCol;
 private int[][] maze;
 private int numberOfRows;
 private int numberOfCols;
-
 
 public Maze(int[][] maze, int currentRow, int currentCol) {
     this.maze = maze;
@@ -50,7 +47,6 @@ public Maze(int[][] maze, int currentRow, int currentCol) {
     this.numberOfRows = maze.length;
     this.numberOfCols = maze[0].length; // Assuming No Jagged Arrays
 }
-
 
 public Maze(int[][] maze, int currentRow, int currentCol, Maze parentMaze) {
     this(maze, currentRow, currentCol);
@@ -90,7 +86,6 @@ public List<AbstractAStarNode> getSuccessors() {
     //Move Right
     if(this.currentCol + 1 < numberOfCols && this.maze[this.currentRow][this.currentCol + 1] != 0)
         possibleMoves.add(new Maze(this.maze, this.currentRow, this.currentCol + 1, this));
-
 
     return possibleMoves;
 }
