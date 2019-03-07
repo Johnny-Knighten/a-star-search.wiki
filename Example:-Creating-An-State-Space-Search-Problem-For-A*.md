@@ -323,8 +323,8 @@ for (AbstractAStarNode node : path) {
 ## Gists Of These Files
 
 Here are links to gists of the files created in this write up:
-* [Maze.java]()
-* [NavigationManhattanDist.java]()
-* [NavigateTerrain.java]()
+* [Maze.java](https://gist.github.com/JKnighten/780d805ea07f2556c1759e0bce1a36a9)
+* [NavigationManhattanDist.java](https://gist.github.com/JKnighten/cf6e83d1a1d5f848bd6d50052c1115ff)
+* [NavigateTerrain.java](https://gist.github.com/JKnighten/866076e5de8e6414c38b79d8df13e6d8)
 
 If you have any questions feel free to contact me!
